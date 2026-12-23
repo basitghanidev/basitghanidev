@@ -165,6 +165,18 @@ I adapted an existing school portal for a new client, with separate access for a
 
 </div>
 
+<br/>
+
+<h3 align="center">🐍 Contribution Snake</h3>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/basitghanidev/basitghanidev/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/basitghanidev/basitghanidev/output/github-snake.svg" />
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/basitghanidev/basitghanidev/output/github-snake.svg" />
+  </picture>
+</div>
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6d28d9,100:ec4899&height=3&section=header" width="100%" alt="" />
 
 ## 🤝 Let's talk
